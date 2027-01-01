@@ -16,8 +16,8 @@
 <details>
 <summary>🎂 Aniversário das Alas</summary>
 
-- 🎂 Olinda: faltam 71 dias, em 12/03 (492 anos)
-- 🎂 Recife: faltam 71 dias, em 12/03 (490 anos)
-- 🎂 Bezerros: faltam 138 dias, em 18/05
+- 🎂 Olinda: faltam 70 dias, em 12/03 (492 anos)
+- 🎂 Recife: faltam 70 dias, em 12/03 (490 anos)
+- 🎂 Bezerros: faltam 137 dias, em 18/05
 
 </details>
